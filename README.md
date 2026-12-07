@@ -4,6 +4,8 @@ See what to keep, replace, or verify before moving a Next.js app off Vercel.
 The checker reads your project locally and prints a checklist with file paths
 and line numbers. It works with any Node.js or container hosting destination.
 
+Built by [Blossom](https://blossom88.com/).
+
 ## Run the checker
 
 Use Node.js 22 or later. No npm dependencies are required.
@@ -60,7 +62,9 @@ settings and a staging deploy. The scanner looks for common source patterns
 and can miss integrations configured outside the code or through dynamic
 references.
 
+Once you have your checklist, follow the
 [Next.js migration guide](https://blossom88.com/blog/what-survived-a-nextjs-redeploy/)
+to move your dependencies and test the app before switching traffic.
 
 ## Run the tests
 
