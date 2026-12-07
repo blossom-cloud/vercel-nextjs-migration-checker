@@ -1,4 +1,4 @@
-# Next.js Migration Checker
+# Vercel Migration Checker for Next.js
 
 See what to keep, replace, or verify before moving a Next.js app off Vercel.
 The checker reads your project locally and prints a checklist with file paths
@@ -9,7 +9,7 @@ and line numbers. It works with any Node.js or container hosting destination.
   Deploy Next.js in your own cloud. Blossom handles the servers.
 </p>
 
-[Next.js Migration Checker on Blossom](https://blossom88.com/tools/nextjs-migration-checker/)
+[Vercel Migration Checker for Next.js on Blossom](https://blossom88.com/tools/nextjs-migration-checker/)
 
 ## Run the checker
 
