@@ -49,6 +49,10 @@ For this app, keep the Node.js runtime, move the cron schedule, and test the
 PostgreSQL connection from your new host. Each finding points to where you
 can start in the code.
 
+**Read on the Blossom blog**
+
+[How to Move a Next.js App from Vercel to Your Own Server](https://blossom88.com/blog/what-survived-a-nextjs-redeploy/)
+
 ## What it checks
 
 - Next.js dependencies and static export configuration.
@@ -61,10 +65,6 @@ requests or file changes. Use the results alongside a review of the dashboard
 settings and a staging deploy. The scanner looks for common source patterns
 and can miss integrations configured outside the code or through dynamic
 references.
-
-Once you have your checklist, follow the
-[Next.js migration guide](https://blossom88.com/blog/what-survived-a-nextjs-redeploy/)
-to move your dependencies and test the app before switching traffic.
 
 ## Run the tests
 
