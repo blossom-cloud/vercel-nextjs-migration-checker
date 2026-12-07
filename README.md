@@ -4,7 +4,10 @@ See what to keep, replace, or verify before moving a Next.js app off Vercel.
 The checker reads your project locally and prints a checklist with file paths
 and line numbers. It works with any Node.js or container hosting destination.
 
-Built by <a href="https://blossom88.com/"><img src="https://blossom88.com/_docs/assets/images/logos/blossom.webp" alt="" width="24" height="24"> Blossom</a>.
+<p>
+  <a href="https://blossom88.com/"><img src="https://blossom88.com/_docs/assets/images/logos/blossom.webp" alt="" width="24" height="24"> <strong>Blossom</strong></a><br>
+  Deploy Next.js in your own cloud. Blossom handles the servers.
+</p>
 
 ## Run the checker
 
