@@ -15,7 +15,7 @@ and line numbers. It works with any Node.js or container hosting destination.
 
 Use Node.js 22 or later. No npm dependencies are required.
 
-    node /path/to/nextjs-migration-checker/nextjs-migration-check.mjs /path/to/nextjs-app
+    node /path/to/vercel-nextjs-migration-checker/nextjs-migration-check.mjs /path/to/nextjs-app
 
 Omit the project path to scan the current directory. For a monorepo, use the
 workspace root when the app depends on packages elsewhere in the workspace.
