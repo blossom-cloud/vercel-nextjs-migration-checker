@@ -9,6 +9,8 @@ and line numbers. It works with any Node.js or container hosting destination.
   Deploy Next.js in your own cloud. Blossom handles the servers.
 </p>
 
+[Next.js Migration Checker on Blossom](https://blossom88.com/tools/nextjs-migration-checker/)
+
 ## Run the checker
 
 Use Node.js 22 or later. No npm dependencies are required.
